@@ -1,16 +1,16 @@
 id,firm,program,profit_target,daily_loss_pct,max_loss_pct,max_loss_type,min_trading_days,note,source,last_verified,status
-ftmo-1step,FTMO,FTMO 1-Step,10%,3,10,end-of-day trailing,,Best day at most 50% of total profit,https://ftmo.com/en/trading-objectives/,2026-12-24,ok
-ftmo-2step,FTMO,FTMO 2-Step,10% / 5%,5,10,static,4 per phase,,https://ftmo.com/en/trading-objectives/,2026-12-24,ok
-ftmo-instant,FTMO,FTMO Instant,,3,10,trailing (closed balance),,Best day at most 30% of total profit for a reward,https://ftmo.com/en/trading-objectives/,2026-12-24,ok
-fundednext-stellar-2step,FundedNext,FundedNext Stellar 2-Step,8% / 5%,5,10,static,5 per phase,,https://help.fundednext.com/en/articles/17255124-stellar-2-step-challenge,2026-12-24,ok
-fundednext-stellar-lite,FundedNext,FundedNext Stellar Lite,8% / 4%,4,8,static,2 per phase,,https://help.fundednext.com/en/articles/17253939-stellar-lite-account,2026-12-24,ok
-fundednext-stellar-1step,FundedNext,FundedNext Stellar 1-Step,10%,3,6,static,2,,https://help.fundednext.com/en/articles/17252927,2026-12-24,ok
-the5ers-high-stakes,The5ers,The5ers High Stakes,10% / 5%,5,10,not stated,3 profitable,,https://the5ers.com/high-stakes/,2026-12-24,ok
-the5ers-hyper-growth,The5ers,The5ers Hyper Growth,10%,3,6,not stated,,The same page also says 'No daily stop-loss'; confirm with the firm,https://the5ers.com/hyper-growth/,2026-12-24,ok
-e8-one,E8 Markets,E8 One,6%,3,4,"trailing, locks at initial balance",,Another E8 article uses 4% daily; the limit can be customised at checkout,https://help.e8markets.com/en/articles/11775980-e8-one,2026-12-24,ok
-e8-pro,E8 Markets,E8 Pro,8%,2.5,8,static,,,https://help.e8markets.com/en/articles/15274219-e8-pro,2026-12-24,ok
-alpha-pro-6,Alpha Capital Group,Alpha Pro 6%,6% / 6%,3,6,static,3 per phase,,https://alphacapitalgroup.uk/product/2-step,2026-12-24,ok
-alpha-pro-8,Alpha Capital Group,Alpha Pro 8%,8% / 5%,4,8,static,3 per phase,,https://alphacapitalgroup.uk/product/2-step,2026-12-24,ok
-alpha-pro-10,Alpha Capital Group,Alpha Pro 10%,10% / 5%,5,10,static,3 per phase,,https://alphacapitalgroup.uk/product/2-step,2026-12-24,ok
-alpha-swing,Alpha Capital Group,Alpha Swing,10% / 5%,5,10,static,3 per phase,,https://alphacapitalgroup.uk/product/2-step,2026-12-24,ok
-blue-guardian-1step,Blue Guardian,Blue Guardian 1 Step Standard,9%,4,6,"trailing, locks at initial balance",3,,https://blueguardian.com/faq/articles/18426782-1-step-standard-rules,2026-12-24,ok
+ftmo-1step,FTMO,FTMO 1-Step,10%,3,10,end-of-day trailing,,Best day at most 50% of total profit,https://ftmo.com/en/trading-objectives/,2026-12-25,ok
+ftmo-2step,FTMO,FTMO 2-Step,10% / 5%,5,10,static,4 per phase,,https://ftmo.com/en/trading-objectives/,2026-12-25,ok
+ftmo-instant,FTMO,FTMO Instant,,3,10,trailing (closed balance),,Best day at most 30% of total profit for a reward,https://ftmo.com/en/trading-objectives/,2026-12-25,ok
+fundednext-stellar-2step,FundedNext,FundedNext Stellar 2-Step,8% / 5%,5,10,static,5 per phase,,https://help.fundednext.com/en/articles/17255124-stellar-2-step-challenge,2026-12-25,ok
+fundednext-stellar-lite,FundedNext,FundedNext Stellar Lite,8% / 4%,4,8,static,2 per phase,,https://help.fundednext.com/en/articles/17253939-stellar-lite-account,2026-12-25,ok
+fundednext-stellar-1step,FundedNext,FundedNext Stellar 1-Step,10%,3,6,static,2,,https://help.fundednext.com/en/articles/17252927,2026-12-25,ok
+the5ers-high-stakes,The5ers,The5ers High Stakes,10% / 5%,5,10,not stated,3 profitable,,https://the5ers.com/high-stakes/,2026-12-25,ok
+the5ers-hyper-growth,The5ers,The5ers Hyper Growth,10%,3,6,not stated,,The same page also says 'No daily stop-loss'; confirm with the firm,https://the5ers.com/hyper-growth/,2026-12-25,ok
+e8-one,E8 Markets,E8 One,6%,3,4,"trailing, locks at initial balance",,Another E8 article uses 4% daily; the limit can be customised at checkout,https://help.e8markets.com/en/articles/11775980-e8-one,2026-12-25,ok
+e8-pro,E8 Markets,E8 Pro,8%,2.5,8,static,,,https://help.e8markets.com/en/articles/15274219-e8-pro,2026-12-25,ok
+alpha-pro-6,Alpha Capital Group,Alpha Pro 6%,6% / 6%,3,6,static,3 per phase,,https://alphacapitalgroup.uk/product/2-step,2026-12-25,ok
+alpha-pro-8,Alpha Capital Group,Alpha Pro 8%,8% / 5%,4,8,static,3 per phase,,https://alphacapitalgroup.uk/product/2-step,2026-12-25,ok
+alpha-pro-10,Alpha Capital Group,Alpha Pro 10%,10% / 5%,5,10,static,3 per phase,,https://alphacapitalgroup.uk/product/2-step,2026-12-25,ok
+alpha-swing,Alpha Capital Group,Alpha Swing,10% / 5%,5,10,static,3 per phase,,https://alphacapitalgroup.uk/product/2-step,2026-12-25,ok
+blue-guardian-1step,Blue Guardian,Blue Guardian 1 Step Standard,9%,4,6,"trailing, locks at initial balance",3,,https://blueguardian.com/faq/articles/18426782-1-step-standard-rules,2026-12-25,ok
