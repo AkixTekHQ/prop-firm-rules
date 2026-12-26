@@ -6,21 +6,21 @@ Not affiliated with any firm listed. Firms change rules without notice: always r
 
 | Program | Profit target | Daily loss | Max loss | Max loss type | Min. trading days | Last verified | Source |
 |---|---|---|---|---|---|---|---|
-| FTMO 1-Step | 10% | 3% | 10% | end-of-day trailing | – | 2026-12-25 | [link](https://ftmo.com/en/trading-objectives/) |
-| FTMO 2-Step | 10% / 5% | 5% | 10% | static | 4 per phase | 2026-12-25 | [link](https://ftmo.com/en/trading-objectives/) |
-| FTMO Instant | – | 3% | 10% | trailing (closed balance) | – | 2026-12-25 | [link](https://ftmo.com/en/trading-objectives/) |
-| FundedNext Stellar 2-Step | 8% / 5% | 5% | 10% | static | 5 per phase | 2026-12-25 | [link](https://help.fundednext.com/en/articles/17255124-stellar-2-step-challenge) |
-| FundedNext Stellar Lite | 8% / 4% | 4% | 8% | static | 2 per phase | 2026-12-25 | [link](https://help.fundednext.com/en/articles/17253939-stellar-lite-account) |
-| FundedNext Stellar 1-Step | 10% | 3% | 6% | static | 2 | 2026-12-25 | [link](https://help.fundednext.com/en/articles/17252927) |
-| The5ers High Stakes | 10% / 5% | 5% | 10% | not stated | 3 profitable | 2026-12-25 | [link](https://the5ers.com/high-stakes/) |
-| The5ers Hyper Growth | 10% | 3% | 6% | not stated | – | 2026-12-25 | [link](https://the5ers.com/hyper-growth/) |
-| E8 One | 6% | 3% | 4% | trailing, locks at initial balance | – | 2026-12-25 | [link](https://help.e8markets.com/en/articles/11775980-e8-one) |
-| E8 Pro | 8% | 2.5% | 8% | static | – | 2026-12-25 | [link](https://help.e8markets.com/en/articles/15274219-e8-pro) |
-| Alpha Pro 6% | 6% / 6% | 3% | 6% | static | 3 per phase | 2026-12-25 | [link](https://alphacapitalgroup.uk/product/2-step) |
-| Alpha Pro 8% | 8% / 5% | 4% | 8% | static | 3 per phase | 2026-12-25 | [link](https://alphacapitalgroup.uk/product/2-step) |
-| Alpha Pro 10% | 10% / 5% | 5% | 10% | static | 3 per phase | 2026-12-25 | [link](https://alphacapitalgroup.uk/product/2-step) |
-| Alpha Swing | 10% / 5% | 5% | 10% | static | 3 per phase | 2026-12-25 | [link](https://alphacapitalgroup.uk/product/2-step) |
-| Blue Guardian 1 Step Standard | 9% | 4% | 6% | trailing, locks at initial balance | 3 | 2026-12-25 | [link](https://blueguardian.com/faq/articles/18426782-1-step-standard-rules) |
+| FTMO 1-Step | 10% | 3% | 10% | end-of-day trailing | – | 2026-12-26 | [link](https://ftmo.com/en/trading-objectives/) |
+| FTMO 2-Step | 10% / 5% | 5% | 10% | static | 4 per phase | 2026-12-26 | [link](https://ftmo.com/en/trading-objectives/) |
+| FTMO Instant | – | 3% | 10% | trailing (closed balance) | – | 2026-12-26 | [link](https://ftmo.com/en/trading-objectives/) |
+| FundedNext Stellar 2-Step | 8% / 5% | 5% | 10% | static | 5 per phase | 2026-12-26 | [link](https://help.fundednext.com/en/articles/17255124-stellar-2-step-challenge) |
+| FundedNext Stellar Lite | 8% / 4% | 4% | 8% | static | 2 per phase | 2026-12-26 | [link](https://help.fundednext.com/en/articles/17253939-stellar-lite-account) |
+| FundedNext Stellar 1-Step | 10% | 3% | 6% | static | 2 | 2026-12-26 | [link](https://help.fundednext.com/en/articles/17252927) |
+| The5ers High Stakes | 10% / 5% | 5% | 10% | not stated | 3 profitable | 2026-12-26 | [link](https://the5ers.com/high-stakes/) |
+| The5ers Hyper Growth | 10% | 3% | 6% | not stated | – | 2026-12-26 | [link](https://the5ers.com/hyper-growth/) |
+| E8 One | 6% | 3% | 4% | trailing, locks at initial balance | – | 2026-12-26 | [link](https://help.e8markets.com/en/articles/11775980-e8-one) |
+| E8 Pro | 8% | 2.5% | 8% | static | – | 2026-12-26 | [link](https://help.e8markets.com/en/articles/15274219-e8-pro) |
+| Alpha Pro 6% | 6% / 6% | 3% | 6% | static | 3 per phase | 2026-12-26 | [link](https://alphacapitalgroup.uk/product/2-step) |
+| Alpha Pro 8% | 8% / 5% | 4% | 8% | static | 3 per phase | 2026-12-26 | [link](https://alphacapitalgroup.uk/product/2-step) |
+| Alpha Pro 10% | 10% / 5% | 5% | 10% | static | 3 per phase | 2026-12-26 | [link](https://alphacapitalgroup.uk/product/2-step) |
+| Alpha Swing | 10% / 5% | 5% | 10% | static | 3 per phase | 2026-12-26 | [link](https://alphacapitalgroup.uk/product/2-step) |
+| Blue Guardian 1 Step Standard | 9% | 4% | 6% | trailing, locks at initial balance | 3 | 2026-12-26 | [link](https://blueguardian.com/faq/articles/18426782-1-step-standard-rules) |
 
 `–` means the firm's page does not state it, or no such rule applies.
 
